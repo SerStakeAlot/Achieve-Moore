@@ -900,14 +900,14 @@
   </button>
 </nav>
 
-<!-- GALA FLYER POPUP (rotates per visit) -->
-<div class="flyer-overlay" id="flyerOverlay" role="dialog" aria-modal="true" aria-label="Hands of Time Gala announcement">
+<!-- GIVING TUESDAY POPUP (gala flyer rotation paused for now) -->
+<div class="flyer-overlay" id="flyerOverlay" role="dialog" aria-modal="true" aria-label="Giving Tuesday campaign announcement">
   <div class="flyer-modal">
     <button class="flyer-close" id="flyerClose" aria-label="Close">&times;</button>
-    <p class="flyer-modal-label" id="flyerLabel">You're Invited</p>
-    <h3 class="flyer-modal-title" id="flyerTitle">Hands of Time Gala</h3>
-    <img id="flyerImg" src="assets/honorees/gala-flyer-bryce.jpg" alt="Hands of Time Gala flyer — proudly honoring Bryce Thompson with the BOWY Legacy Award, Saturday December 5, 2026, 7:00–10:00 PM, Hyatt Regency Villa Christina" />
-    <a href="/gala" class="flyer-modal-cta" id="flyerCta">Explore the Gala</a>
+    <p class="flyer-modal-label" id="flyerLabel">Today Only</p>
+    <h3 class="flyer-modal-title" id="flyerTitle">Giving Tuesday</h3>
+    <img id="flyerImg" src="giving tuesday 1.jpg" alt="Giving Tuesday campaign — support the Achieve M.O.O.R.E. Foundation" />
+    <a href="https://www.zeffy.com/en-US/donation-form/hands-of-time-gala-10-years-of-achieve-moore" target="_blank" rel="noopener" class="flyer-modal-cta" id="flyerCta">Donate Now</a>
   </div>
 </div>
 
@@ -1465,11 +1465,12 @@ navLinks.querySelectorAll('a').forEach(link => {
   slideshow.addEventListener('mouseleave', resetTimer);
 })();
 
-// ── Gala flyer popup — shows once per visit, rotates flyers between visits ──
+// ── Flyer popup — currently showing the Giving Tuesday campaign.
+//    (Gala flyer rotation is paused for now; FLYERS below is kept so it can be re-enabled.)
 (function () {
   const overlay = document.getElementById('flyerOverlay');
   if (!overlay) return;
-  const KEY = 'am_gala_flyer_seen_v3';
+  const KEY = 'am_gala_flyer_seen_v4';
   let seen = false;
   try { seen = sessionStorage.getItem(KEY) === '1'; } catch (e) {}
   if (seen) return;
@@ -1524,22 +1525,29 @@ navLinks.querySelectorAll('a').forEach(link => {
       href: '/gala#sponsors'
     }
   ];
-  let idx = 0;
-  try {
-    idx = parseInt(localStorage.getItem('am_flyer_rotation') || '0', 10) % FLYERS.length;
-    if (isNaN(idx) || idx < 0) idx = 0;
-    localStorage.setItem('am_flyer_rotation', String((idx + 1) % FLYERS.length));
-  } catch (e) {}
-  const f = FLYERS[idx];
-  document.getElementById('flyerLabel').textContent = f.label;
-  document.getElementById('flyerTitle').textContent = f.title;
+  void FLYERS; // rotation paused while the Giving Tuesday campaign runs
+
+  // Giving Tuesday campaign — one popup cycling through the campaign images
+  const GT_IMAGES = [
+    'giving tuesday 1.jpg',
+    'giving tuesday 2.jpg',
+    'giving tuesday 3.jpg',
+    'giving tuesday 4.jpg',
+    'giving tuesday 5.jpg',
+    'giving tuesday 6.jpg'
+  ];
+  GT_IMAGES.forEach((src) => { const pre = new Image(); pre.src = src; });
   const img = document.getElementById('flyerImg');
-  img.src = f.src; img.alt = f.alt;
-  const cta = document.getElementById('flyerCta');
-  cta.textContent = f.cta; cta.href = f.href;
+  let gt = 0;
+  const gtTimer = setInterval(() => {
+    gt = (gt + 1) % GT_IMAGES.length;
+    img.src = GT_IMAGES[gt];
+    img.alt = 'Giving Tuesday campaign — support the Achieve M.O.O.R.E. Foundation (image ' + (gt + 1) + ' of ' + GT_IMAGES.length + ')';
+  }, 3500);
 
   function dismiss() {
     overlay.classList.remove('open');
+    clearInterval(gtTimer);
     try { sessionStorage.setItem(KEY, '1'); } catch (e) {}
   }
 
