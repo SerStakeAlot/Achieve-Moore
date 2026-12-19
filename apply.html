@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>$10,000 Scholarship Application — Achieve M.O.O.R.E Foundation</title>
-<meta name="description" content="Apply for the Achieve M.O.O.R.E Foundation $10,000 for 10 Years Scholarship. Open to AUC students at Clark Atlanta, Morehouse, Morris Brown and Spelman. Applications due November 27.">
-<meta property="og:title" content="$10,000 for 10 Years — Scholarship Application">
-<meta property="og:description" content="A $10,000 scholarship for AUC students. 3.0+ GPA, 100+ service hours, and a 90-second video. Applications due November 27.">
+<title>Scholarship Recipients — Achieve M.O.O.R.E Foundation</title>
+<meta name="description" content="Meet the scholarship recipients of the Achieve M.O.O.R.E Foundation $10,000 for 10 Years Scholarship.">
+<meta property="og:title" content="Scholarship Recipients — Achieve M.O.O.R.E Foundation">
+<meta property="og:description" content="Meet the scholarship recipients selected at the Hands of Time Gala.">
 <meta property="og:image" content="https://achievemoorefoundation.org/assets/og-logo.png">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Montserrat:wght@300;400;600;700;900&display=swap" rel="stylesheet">
 <style>
@@ -364,6 +364,38 @@
   .footer-bottom { font-size: 10px; color: rgba(26,26,26,0.3); letter-spacing: 0.1em; }
   .footer-bottom a { color: rgba(200,146,10,0.7); text-decoration: underline; }
 
+  .recipient-section {
+    flex: 1; max-width: 1080px; width: 100%; margin: 0 auto;
+    padding: 80px 40px 100px; text-align: center;
+  }
+  .recipient-status {
+    display: inline-block; margin-bottom: 18px;
+    color: var(--maroon); font-size: 10px; font-weight: 700;
+    letter-spacing: 0.28em; text-transform: uppercase;
+  }
+  .recipient-feature {
+    display: block; width: 100%; max-width: 760px; height: auto;
+    margin: 0 auto 28px; border: 1px solid rgba(200,146,10,0.35);
+    box-shadow: 0 18px 50px rgba(0,0,0,0.12);
+  }
+  .recipient-story {
+    max-width: 760px; margin: 0 auto 36px;
+    padding: 28px 32px; border-left: 3px solid var(--gold);
+    background: rgba(245,243,240,0.55); text-align: left;
+  }
+  .recipient-story h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px; font-weight: 600; color: #1a1a1a; margin-bottom: 6px;
+  }
+  .recipient-story p { font-size: 13px; line-height: 1.8; color: rgba(26,26,26,0.7); }
+  .recipient-flyer {
+    display: block; width: 100%; max-width: 760px; height: auto;
+    margin: 0 auto; border: 1px solid rgba(200,146,10,0.35);
+    box-shadow: 0 18px 50px rgba(0,0,0,0.12);
+  }
+  @media (max-width: 768px) {
+    .recipient-section { padding: 56px 20px 72px; }
+  }
   @keyframes fadeUp {
     from { opacity: 0; transform: translateY(26px); }
     to   { opacity: 1; transform: translateY(0); }
@@ -464,6 +496,7 @@
   </button>
 </nav>
 
+<template>
 <!-- PAGE HERO -->
 <section class="page-hero">
   <p class="page-hero-label">The Achieve M.O.O.R.E Foundation Scholarship</p>
@@ -732,6 +765,20 @@
   </div>
 </section>
 
+</template>
+
+<section class="recipient-section">
+  <p class="recipient-status">Applications Closed</p>
+  <h1 class="section-title">Scholarship Recipients</h1>
+  <img class="recipient-feature" src="assets/scholarship/scholarship-kennedy.webp" alt="Kennedy receiving the $10,000 Achieve M.O.O.R.E scholarship check" />
+  <div class="recipient-story">
+    <h2>Joshua Coleman</h2>
+    <p>Book Scholarship Award recipient and Georgetown University graduate student. The Achieve M.O.O.R.E Foundation was honored to support Joshua&rsquo;s educational journey.</p>
+  </div>
+  <img class="recipient-feature" src="assets/scholarship/scholarship-joshua.webp" alt="Joshua Coleman, Achieve M.O.O.R.E Book Scholarship Award recipient" />
+  <img class="recipient-flyer" src="assets/scholarship/scholarship-recipients.jpg" alt="Achieve M.O.O.R.E scholarship recipients" />
+</section>
+
 <!-- FOOTER -->
 <footer>
   <div class="footer-logo">
@@ -746,12 +793,11 @@
     <a class="linkedin-orb" href="https://www.linkedin.com/company/achieve-moore-foundation-inc" target="_blank" rel="noopener" aria-label="Achieve M.O.O.R.E on LinkedIn"><canvas aria-hidden="true"></canvas><span data-text="LinkedIn">LinkedIn</span></a>
   </div>
   <script src="assets/linkedin-orb.js" defer></script>
-  <script src="assets/gala-countdown.js" defer></script>
   <p class="footer-nonprofit">Achieve M.O.O.R.E Foundation INC. 501(c)(3) Non Profit Organization</p>
   <p class="footer-bottom">&copy; 2016 Achieve M.O.O.R.E &mdash; <a href="#">Terms and Conditions</a></p>
 </footer>
 
-<script>
+<script type="text/plain">
 // ─────────────────────────────────────────────────────────────────────────
 // CONFIG — same Worker that powers gala checkout & seating.
 // ─────────────────────────────────────────────────────────────────────────

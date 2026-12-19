@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hands of Time Gala — Achieve M.O.O.R.E</title>
-<meta name="description" content="Celebrate the Hands of Time Gala on December 5, 2026, featuring Georgia State Representative Robert Dawson as keynote speaker.">
+<title>Gala Memories — Achieve M.O.O.R.E</title>
+<meta name="description" content="Missed the Hands of Time Gala? We saved you a seat for the next one. Explore the 2026 photo gallery.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Achieve M.O.O.R.E Foundation">
-<meta property="og:title" content="Hands of Time Gala — Achieve M.O.O.R.E">
-<meta property="og:description" content="Celebrate the Hands of Time Gala on December 5, 2026, featuring Georgia State Representative Robert Dawson as keynote speaker.">
+<meta property="og:title" content="Gala Memories — Achieve M.O.O.R.E">
+<meta property="og:description" content="Missed the Hands of Time Gala? We saved you a seat for the next one. Explore the 2026 photo gallery.">
 <meta property="og:url" content="https://achievemoorefoundation.org/gala">
 <meta property="og:image" content="https://achievemoorefoundation.org/assets/og-logo.png">
 <meta property="og:image:width" content="1072">
 <meta property="og:image:height" content="1072">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Hands of Time Gala — Achieve M.O.O.R.E">
-<meta name="twitter:description" content="Celebrate the Hands of Time Gala on December 5, 2026, featuring Georgia State Representative Robert Dawson as keynote speaker.">
+<meta name="twitter:title" content="Gala Memories — Achieve M.O.O.R.E">
+<meta name="twitter:description" content="Missed the Hands of Time Gala? We saved you a seat for the next one. Explore the 2026 photo gallery.">
 <meta name="twitter:image" content="https://achievemoorefoundation.org/assets/og-logo.png">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Montserrat:wght@300;400;600;700;900&display=swap" rel="stylesheet">
 <style>
@@ -885,6 +885,68 @@
       letter-spacing: 0.18em !important;
     }
   }
+
+  .gallery-section {
+    flex: 1;
+    width: 100%;
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 72px 40px 96px;
+  }
+  .gallery-heading { text-align: center; margin-bottom: 36px; }
+  .gallery-heading .section-label {
+    font-size: 10px; font-weight: 700; letter-spacing: 0.42em;
+    text-transform: uppercase; color: var(--gold); margin-bottom: 14px;
+  }
+  .gallery-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(30px, 4vw, 46px); font-weight: 600;
+    color: #1a1a1a;
+  }
+  .gallery-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px; margin-bottom: 30px;
+  }
+  .gallery-photo { display: block; overflow: hidden; aspect-ratio: 4 / 3; background: #191514; }
+  .gallery-photo img {
+    display: block; width: 100%; height: 100%; object-fit: cover;
+    object-position: center 20%;
+    transition: transform 0.3s ease;
+  }
+  .gallery-photo:hover img { transform: scale(1.03); }
+  .gallery-photo:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  .gallery-invite {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 28px; padding: 38px 42px;
+    background: #191514; border-left: 4px solid var(--gold);
+    color: #ffffff;
+  }
+  .gallery-count {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px; font-weight: 600; color: #e2bd62; margin-bottom: 6px;
+  }
+  .gallery-copy { font-size: 13px; line-height: 1.7; color: rgba(255,255,255,0.72); }
+  .gallery-link {
+    flex: 0 0 auto; display: inline-block;
+    padding: 14px 20px; background: var(--gold); color: #ffffff;
+    text-decoration: none; text-transform: uppercase;
+    font-size: 10px; font-weight: 700; letter-spacing: 0.14em;
+    transition: background 0.2s, transform 0.2s;
+  }
+  .gallery-link:hover { background: #a97908; transform: translateY(-2px); }
+  .recap-section {
+    position: relative; width: 100%; margin: 72px auto 0;
+    background: #0d0b0a; overflow: hidden;
+  }
+  .recap-video {
+    display: block; width: 100%; max-height: 78vh; margin: 0 auto;
+    object-fit: contain; background: #0d0b0a;
+  }
+  @media (max-width: 768px) {
+    .gallery-section { padding: 52px 24px 70px; }
+    .gallery-invite { align-items: flex-start; flex-direction: column; padding: 30px 26px; }
+    .gallery-link { width: 100%; text-align: center; }
+  }
 </style>
 </head>
 <body>
@@ -903,24 +965,25 @@
     <li class="nav-item-dropdown">
       <a href="/gala" class="active">Hands of Time Gala</a>
       <ul class="nav-sub">
-        <li><a href="/gala#honorees">Honorees</a></li>
-        <li><a href="/gala#sponsors">Sponsors</a></li>
-        <li><a href="/gala#tickets">Buy Tickets</a></li>
+        <li><a href="/gala#gallery">Photo Gallery</a></li>
       </ul>
     </li>
     <li><a href="/apply">Scholarship</a></li>
     <li><a href="/board">Meet the Board</a></li>
     <li><a href="/newsletter">A.M News</a></li>
     <li><a href="/about">About Us</a></li>
-    <li class="mobile-donate"><a href="https://www.zeffy.com/en-US/donation-form/hands-of-time-gala-10-years-of-achieve-moore" target="_blank" rel="noopener">Donate</a></li>
   </ul>
   <div class="nav-overlay" id="navOverlay"></div>
-  <a href="https://www.zeffy.com/en-US/donation-form/hands-of-time-gala-10-years-of-achieve-moore" target="_blank" rel="noopener" class="nav-donate">Donate</a>
   <button class="hamburger" id="hamburger" aria-label="Menu">
     <span></span><span></span><span></span>
   </button>
 </nav>
 
+<section class="recap-section" aria-label="Hands of Time Gala recap video">
+  <video class="recap-video" src="assets/gala/hands-of-time-recap.mp4" autoplay muted loop playsinline controls preload="metadata"></video>
+</section>
+
+<template>
 <!-- PAGE HERO -->
 <section class="page-hero">
   <p class="page-hero-label">A Night of Legacy</p>
@@ -1245,6 +1308,42 @@
 
 </section>
 
+ </template>
+
+<section class="page-hero">
+  <p class="page-hero-label">Hands of Time Gala</p>
+  <h1 class="page-hero-title">Missed it this year?</h1>
+  <p class="page-hero-subtitle">We saved you a seat for the next one.</p>
+  <div class="gold-divider"></div>
+</section>
+
+<section class="gallery-section" id="gallery">
+  <div class="gallery-heading">
+    <p class="section-label">The 2026 Celebration</p>
+    <h2>Every moment, remembered.</h2>
+  </div>
+  <div class="gallery-grid">
+    <a class="gallery-photo" href="https://we.tl/a-GUrYCs8pVZV9wB6D" target="_blank" rel="noopener" aria-label="Open the full gallery: Kareem and his mother">
+      <img src="assets/gala-gallery/kareem-and-mom.webp" alt="Kareem and his mother from behind during the gala" loading="lazy" />
+    </a>
+    <a class="gallery-photo" href="https://we.tl/a-GUrYCs8pVZV9wB6D" target="_blank" rel="noopener" aria-label="Open the full gallery: gala program">
+      <img src="assets/gala-gallery/panflip.webp" alt="A guest holds the open Hands of Time Gala program" loading="lazy" />
+    </a>
+    <a class="gallery-photo" href="https://we.tl/a-GUrYCs8pVZV9wB6D" target="_blank" rel="noopener" aria-label="Open the full gallery: guests during the program">
+      <img src="assets/gala-gallery/audience.webp" alt="Gala guests applauding during the program" loading="lazy" />
+    </a>
+    <a class="gallery-photo" href="https://we.tl/a-GUrYCs8pVZV9wB6D" target="_blank" rel="noopener" aria-label="Open the full gallery: Johnathan portrait">
+      <img src="assets/gala-gallery/johnathan.webp" alt="Johnathan poses in black tie at the gala" loading="lazy" />
+    </a>
+  </div>
+  <div class="gallery-invite">
+    <div>
+      <p class="gallery-copy">Continue the evening with the complete photo collection.</p>
+    </div>
+    <a class="gallery-link" href="https://we.tl/a-GUrYCs8pVZV9wB6D" target="_blank" rel="noopener">View the full Hands of Time Gala album</a>
+  </div>
+</section>
+
 <!-- FOOTER -->
 <footer>
   <div class="footer-logo">
@@ -1259,12 +1358,11 @@
     <a class="linkedin-orb" href="https://www.linkedin.com/company/achieve-moore-foundation-inc" target="_blank" rel="noopener" aria-label="Achieve M.O.O.R.E on LinkedIn"><canvas aria-hidden="true"></canvas><span data-text="LinkedIn">LinkedIn</span></a>
   </div>
   <script src="assets/linkedin-orb.js" defer></script>
-  <script src="assets/gala-countdown.js" defer></script>
   <p class="footer-nonprofit">Achieve M.O.O.R.E Foundation INC. 501(c)(3) Non Profit Organization</p>
   <p class="footer-bottom">&copy; 2016 Achieve M.O.O.R.E &mdash; <a href="#">Terms and Conditions</a></p>
 </footer>
 
-<script>
+<script type="text/plain">
 // ── Countdown hourglass ── sand drains from the top bulb as the gala approaches
 (() => {
   const GALA = new Date('2026-12-05T19:00:00-05:00').getTime();
