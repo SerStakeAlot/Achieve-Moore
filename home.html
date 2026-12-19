@@ -4,18 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Achieve M.O.O.R.E</title>
-<meta name="description" content="Join Achieve M.O.O.R.E. for the 2026 Hands of Time Gala featuring Georgia State Representative Robert Dawson as keynote speaker.">
+<meta name="description" content="Achieve M.O.O.R.E. Foundation develops leaders and expands opportunity through scholarship, mentorship, service, and professional development.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Achieve M.O.O.R.E Foundation">
 <meta property="og:title" content="Achieve M.O.O.R.E">
-<meta property="og:description" content="Join Achieve M.O.O.R.E. for the 2026 Hands of Time Gala featuring Georgia State Representative Robert Dawson as keynote speaker.">
+<meta property="og:description" content="Achieve M.O.O.R.E. Foundation develops leaders and expands opportunity through scholarship, mentorship, service, and professional development.">
 <meta property="og:url" content="https://achievemoorefoundation.org/home">
 <meta property="og:image" content="https://achievemoorefoundation.org/assets/og-logo.png">
 <meta property="og:image:width" content="1072">
 <meta property="og:image:height" content="1072">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Achieve M.O.O.R.E">
-<meta name="twitter:description" content="Join Achieve M.O.O.R.E. for the 2026 Hands of Time Gala featuring Georgia State Representative Robert Dawson as keynote speaker.">
+<meta name="twitter:description" content="Achieve M.O.O.R.E. Foundation develops leaders and expands opportunity through scholarship, mentorship, service, and professional development.">
 <meta name="twitter:image" content="https://achievemoorefoundation.org/assets/og-logo.png">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Montserrat:wght@300;400;600;700;900&display=swap" rel="stylesheet">
 <style>
@@ -230,57 +230,6 @@
     cursor: pointer; text-decoration: none; transition: all 0.25s; display: inline-block;
   }
   .btn-outline:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
-
-  /* KEYNOTE SPOTLIGHT */
-  .home-keynote {
-    position: relative; z-index: 10;
-    padding: 58px 40px;
-    background: linear-gradient(110deg, #59101b, #24191a 72%);
-    color: #ffffff;
-    overflow: hidden;
-  }
-  .home-keynote::before {
-    content: ''; position: absolute; top: 0; left: 0; width: 5px; height: 100%;
-    background: var(--gold);
-  }
-  .home-keynote-inner {
-    display: grid; grid-template-columns: minmax(220px, 0.8fr) 1.2fr;
-    max-width: 1040px; min-height: 340px; margin: 0 auto;
-    border: 1px solid rgba(200,146,10,0.45);
-    background: rgba(15,12,12,0.32);
-  }
-  .home-keynote-photo {
-    min-height: 340px; width: 100%; height: 100%;
-    object-fit: cover; object-position: center 25%; display: block;
-  }
-  .home-keynote-copy {
-    padding: 42px 52px; display: flex; flex-direction: column;
-    justify-content: center; align-items: flex-start;
-  }
-  .home-keynote .section-label { color: #e0b94e; margin-bottom: 12px; }
-  .home-keynote h2 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(34px, 5vw, 52px); line-height: 1.05;
-    font-weight: 600; margin-bottom: 8px;
-  }
-  .home-keynote-role {
-    color: #e0b94e; font-size: 11px; line-height: 1.7;
-    font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
-    margin-bottom: 18px;
-  }
-  .home-keynote-copy > p:not(.section-label):not(.home-keynote-role) {
-    max-width: 570px; color: rgba(255,255,255,0.82);
-    font-size: 14px; line-height: 1.85; margin-bottom: 20px;
-  }
-  .home-keynote-actions { display: flex; gap: 12px; flex-wrap: wrap; }
-  .home-keynote-actions a {
-    display: inline-block; padding: 13px 20px; text-decoration: none;
-    text-transform: uppercase; font-size: 10px; font-weight: 700;
-    letter-spacing: 0.12em; border: 1px solid #d5ac3e;
-    color: #ffffff; transition: background 0.2s, color 0.2s;
-  }
-  .home-keynote-actions a:first-child { background: #c8920a; border-color: #c8920a; }
-  .home-keynote-actions a:hover { background: #ffffff; border-color: #ffffff; color: #351217; }
 
   /* MISSION */
   .mission {
@@ -720,13 +669,6 @@
     .hero-ctas { flex-direction: column; align-items: center; gap: 14px; }
     .btn-primary, .btn-outline { width: 100%; max-width: 280px; text-align: center; }
 
-    .home-keynote { padding: 36px 20px; }
-    .home-keynote-inner { grid-template-columns: 1fr; }
-    .home-keynote-photo { min-height: 0; aspect-ratio: 4 / 3; object-position: center 22%; }
-    .home-keynote-copy { padding: 30px 24px 32px; }
-    .home-keynote-actions { flex-direction: column; width: 100%; }
-    .home-keynote-actions a { text-align: center; }
-
     .mission { padding: 60px 24px; }
     .mission h2 { font-size: clamp(26px, 7vw, 40px); }
     .mission p { font-size: 14px; }
@@ -796,67 +738,6 @@
     }
   }
 
-  /* ── GALA FLYER POPUP (first visit) ── */
-  .flyer-overlay {
-    position: fixed; inset: 0; z-index: 2000;
-    background: rgba(20,16,10,0.72); backdrop-filter: blur(4px);
-    display: none; align-items: center; justify-content: center;
-    padding: 24px;
-  }
-  .flyer-overlay.open { display: flex; animation: flyerFade 0.4s ease; }
-  @keyframes flyerFade {
-    from { opacity: 0; }
-    to { opacity: 1; }
-  }
-  .flyer-modal {
-    position: relative;
-    width: 100%; max-width: 420px;
-    max-height: 92vh; overflow-y: auto;
-    background: #ffffff; border-radius: 18px;
-    border: 1px solid rgba(200,146,10,0.35);
-    box-shadow: 0 30px 80px rgba(0,0,0,0.45);
-    padding: 36px 28px 30px; text-align: center;
-    animation: flyerUp 0.45s ease;
-  }
-  @keyframes flyerUp {
-    from { opacity: 0; transform: translateY(24px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-  .flyer-close {
-    position: absolute; top: 14px; right: 16px;
-    background: none; border: none; cursor: pointer;
-    font-size: 26px; line-height: 1; color: rgba(26,26,26,0.4);
-    transition: color 0.2s;
-  }
-  .flyer-close:hover { color: var(--gold); }
-  .flyer-modal-label {
-    font-size: 9px; font-weight: 700; letter-spacing: 0.26em;
-    text-transform: uppercase; color: var(--gold); margin-bottom: 8px;
-  }
-  .flyer-modal-title {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 28px; font-weight: 700; color: #1a1a1a; margin-bottom: 16px;
-  }
-  .flyer-modal img {
-    display: block; width: 100%;
-    border-radius: 12px;
-    border: 1px solid rgba(200,146,10,0.3);
-    box-shadow: 0 14px 40px rgba(0,0,0,0.18);
-    margin-bottom: 22px;
-  }
-  .flyer-modal-cta {
-    display: inline-block;
-    background: var(--gold); color: #ffffff;
-    font-size: 10px; font-weight: 800; letter-spacing: 0.22em;
-    text-transform: uppercase; text-decoration: none;
-    padding: 14px 36px; border-radius: 999px;
-    transition: background 0.25s, transform 0.15s, box-shadow 0.25s;
-  }
-  .flyer-modal-cta:hover {
-    background: #b3820a;
-    transform: translateY(-1px);
-    box-shadow: 0 8px 22px rgba(200,146,10,0.35);
-  }
 </style>
 </head>
 <body>
@@ -882,9 +763,7 @@
     <li class="nav-item-dropdown">
       <a href="/gala">Hands of Time Gala</a>
       <ul class="nav-sub">
-        <li><a href="/gala#honorees">Honorees</a></li>
-        <li><a href="/gala#sponsors">Sponsors</a></li>
-        <li><a href="/gala#tickets">Buy Tickets</a></li>
+        <li><a href="/gala#gallery">Photo Gallery</a></li>
       </ul>
     </li>
     <li><a href="/apply">Scholarship</a></li>
@@ -900,41 +779,13 @@
   </button>
 </nav>
 
-<!-- GIVING TUESDAY POPUP (gala flyer rotation paused for now) -->
-<div class="flyer-overlay" id="flyerOverlay" role="dialog" aria-modal="true" aria-label="Giving Tuesday campaign announcement">
-  <div class="flyer-modal">
-    <button class="flyer-close" id="flyerClose" aria-label="Close">&times;</button>
-    <p class="flyer-modal-label" id="flyerLabel">Today Only</p>
-    <h3 class="flyer-modal-title" id="flyerTitle">Giving Tuesday</h3>
-    <img id="flyerImg" src="giving tuesday 1.jpg" alt="Giving Tuesday campaign — support the Achieve M.O.O.R.E. Foundation" />
-    <a href="https://www.zeffy.com/en-US/donation-form/hands-of-time-gala-10-years-of-achieve-moore" target="_blank" rel="noopener" class="flyer-modal-cta" id="flyerCta">Donate Now</a>
-  </div>
-</div>
-
 <!-- HERO -->
 <section class="hero">
   <p class="hero-eyebrow">Born to Give More, Time to Achieve M.O.O.R.E</p>
   <h1 class="hero-title">ACHIEVE<br><span class="gold">M.O.O.R.E</span></h1>
   <p class="hero-subtitle">The goal is not only to succeed, but as you succeed, bring others with you. It is one thing to achieve, but one should strive to Achieve M.O.O.R.E.</p>
   <div class="hero-ctas">
-    <a href="/gala#tickets" class="btn-primary">Reserve Gala Tickets</a>
-    <a href="/gala#keynote" class="btn-outline">Meet Our Keynote</a>
-  </div>
-</section>
-
-<section class="home-keynote" aria-labelledby="home-keynote-title">
-  <div class="home-keynote-inner">
-    <img class="home-keynote-photo" src="Representative%20Robert%20dawson.jpg" alt="Georgia State Representative Robert Dawson" loading="lazy" />
-    <div class="home-keynote-copy">
-      <p class="section-label">2026 Hands of Time Gala · Keynote Speaker</p>
-      <h2 id="home-keynote-title">Representative Robert Dawson</h2>
-      <p class="home-keynote-role">Georgia House District 65</p>
-      <p>Rooted in community service, youth mentorship, and public leadership, Representative Dawson brings a perspective shaped by listening to the people he serves. His experience includes service as a staff writer in the U.S. House of Representatives.</p>
-      <div class="home-keynote-actions">
-        <a href="/gala#tickets">Join Us December 5</a>
-        <a href="https://www.robertforgeorgia.com/" target="_blank" rel="noopener">Visit Robert’s Official Site</a>
-      </div>
-    </div>
+    <a href="/gala" class="btn-primary">Watch Gala Recap</a>
   </div>
 </section>
 
@@ -1109,7 +960,6 @@
     <a class="linkedin-orb" href="https://www.linkedin.com/company/achieve-moore-foundation-inc" target="_blank" rel="noopener" aria-label="Achieve M.O.O.R.E on LinkedIn"><canvas aria-hidden="true"></canvas><span data-text="LinkedIn">LinkedIn</span></a>
   </div>
   <script src="assets/linkedin-orb.js" defer></script>
-  <script src="assets/gala-countdown.js" defer></script>
   <p class="footer-nonprofit">Achieve M.O.O.R.E Foundation INC. 501(c)(3) Non Profit Organization</p>
   <p class="footer-bottom">&copy; 2016 Achieve M.O.O.R.E &mdash; <a href="#">Terms and Conditions</a></p>
 </footer>
@@ -1465,100 +1315,6 @@ navLinks.querySelectorAll('a').forEach(link => {
   slideshow.addEventListener('mouseleave', resetTimer);
 })();
 
-// ── Flyer popup — currently showing the Giving Tuesday campaign.
-//    (Gala flyer rotation is paused for now; FLYERS below is kept so it can be re-enabled.)
-(function () {
-  const overlay = document.getElementById('flyerOverlay');
-  if (!overlay) return;
-  const KEY = 'am_gala_flyer_seen_v4';
-  let seen = false;
-  try { seen = sessionStorage.getItem(KEY) === '1'; } catch (e) {}
-  if (seen) return;
-
-  const FLYERS = [
-    {
-      src: 'assets/honorees/gala-flyer-bryce.jpg',
-      alt: 'Hands of Time Gala flyer — proudly honoring Bryce Thompson with the BOWY Legacy Award, Saturday December 5, 2026, 7:00–10:00 PM, Hyatt Regency Villa Christina',
-      label: "You're Invited",
-      title: 'Hands of Time Gala',
-      cta: 'Explore the Gala',
-      href: '/gala'
-    },
-    {
-      src: 'assets/honorees/gala-flyer-kevin-james.jpg',
-      alt: 'Hands of Time Gala flyer — proudly honoring Dr. Kevin James, President of Morris Brown College, with the Leadership & Excellence Award, Saturday December 5, 2026, 7:00–10:00 PM, Hyatt Regency Villa Christina',
-      label: 'Proudly Honoring',
-      title: 'Dr. Kevin James',
-      cta: 'Meet the Honorees',
-      href: '/gala#honorees'
-    },
-    {
-      src: 'assets/honorees/gala-flyer-david-bishop.jpg',
-      alt: 'Hands of Time Gala flyer — proudly honoring David "Dos Dias" Bishop, Grammy Award-winning producer, with The Rising Hour Award, Saturday December 5, 2026, 7:00–10:00 PM, Hyatt Regency Villa Christina',
-      label: 'Proudly Honoring',
-      title: 'David “Dos Dias” Bishop',
-      cta: 'Meet the Honorees',
-      href: '/gala#honorees'
-    },
-    {
-      src: 'assets/honorees/gala-flyer-franklins.jpg',
-      alt: 'Hands of Time Gala flyer — proudly honoring Dwight Franklin and LaShelle Franklin, Esq., co-founders of the Williams-Franklin Foundation, with the Adreina Rainey Humanitarian Award, Saturday December 5, 2026, 7:00–10:00 PM, Hyatt Regency Villa Christina',
-      label: 'Proudly Honoring',
-      title: 'Dwight & LaShelle Franklin, Esq.',
-      cta: 'Meet the Honorees',
-      href: '/gala#honorees'
-    },
-    {
-      src: 'assets/honorees/gala-flyer-adreina-rainey.jpg',
-      alt: 'Announcing the Adreina Rainey Humanitarian Award — the highest honor of the Achieve M.O.O.R.E. Foundation, in loving memory of Adreina Rainey. Inaugural recipients will be announced soon.',
-      label: 'Announcing',
-      title: 'The Adreina Rainey Humanitarian Award',
-      cta: 'Learn More',
-      href: '/gala#humanitarian-award'
-    },
-    {
-      src: 'assets/sponsors/sundial-flyer-ey-parker.jpg',
-      alt: 'Celebrating our first Sundial Partner — thank you, EY Parker Foundation, for investing in scholarships, leadership, and career launch for the next generation',
-      label: 'Thank You',
-      title: 'Our First Sundial Partner',
-      cta: 'Meet Our Sponsors',
-      href: '/gala#sponsors'
-    }
-  ];
-  void FLYERS; // rotation paused while the Giving Tuesday campaign runs
-
-  // Giving Tuesday campaign — one popup cycling through the campaign images
-  const GT_IMAGES = [
-    'giving tuesday 1.jpg',
-    'giving tuesday 2.jpg',
-    'giving tuesday 3.jpg',
-    'giving tuesday 4.jpg',
-    'giving tuesday 5.jpg',
-    'giving tuesday 6.jpg'
-  ];
-  GT_IMAGES.forEach((src) => { const pre = new Image(); pre.src = src; });
-  const img = document.getElementById('flyerImg');
-  let gt = 0;
-  const gtTimer = setInterval(() => {
-    gt = (gt + 1) % GT_IMAGES.length;
-    img.src = GT_IMAGES[gt];
-    img.alt = 'Giving Tuesday campaign — support the Achieve M.O.O.R.E. Foundation (image ' + (gt + 1) + ' of ' + GT_IMAGES.length + ')';
-  }, 3500);
-
-  function dismiss() {
-    overlay.classList.remove('open');
-    clearInterval(gtTimer);
-    try { sessionStorage.setItem(KEY, '1'); } catch (e) {}
-  }
-
-  setTimeout(() => overlay.classList.add('open'), 800);
-  document.getElementById('flyerClose').addEventListener('click', dismiss);
-  overlay.addEventListener('click', (e) => { if (e.target === overlay) dismiss(); });
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && overlay.classList.contains('open')) dismiss();
-  });
-  overlay.querySelector('.flyer-modal-cta').addEventListener('click', dismiss);
-})();
 </script>
 </body>
 </html>
