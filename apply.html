@@ -383,8 +383,56 @@
     margin: 0 auto; border: 1px solid rgba(200,146,10,0.35);
     box-shadow: 0 18px 50px rgba(0,0,0,0.12);
   }
+
+  /* IAMS partnership spotlight */
+  .scholarship {
+    width: 100%; padding: 80px 40px 100px;
+    border-top: 1px solid rgba(200,146,10,0.2);
+  }
+  .scholarship-inner {
+    max-width: 1080px; margin: 0 auto;
+    display: grid; grid-template-columns: 1.05fr 1fr;
+    gap: 60px; align-items: center;
+  }
+  .scholarship-copy .section-label {
+    font-size: 10px; font-weight: 700; letter-spacing: 0.42em;
+    text-transform: uppercase; color: var(--gold);
+    text-align: left; margin-bottom: 16px;
+  }
+  .scholarship-copy h2 {
+    font-family: 'Cormorant Garamond', serif; font-size: clamp(30px, 4.2vw, 48px);
+    font-weight: 600; color: #1a1a1a; line-height: 1.1; margin-bottom: 10px;
+  }
+  .scholarship-copy .partner-line {
+    display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+    font-family: 'Cormorant Garamond', serif; font-size: clamp(22px, 3vw, 30px);
+    font-weight: 600; color: var(--gold); margin-bottom: 24px;
+  }
+  .scholarship-copy .partner-line .x { color: rgba(26,26,26,0.35); font-size: 0.8em; }
+  .scholarship-amount {
+    font-family: 'Cormorant Garamond', serif; font-weight: 700;
+    font-size: clamp(46px, 8vw, 78px); color: var(--gold); line-height: 1;
+    margin-bottom: 20px;
+  }
+  .scholarship-copy p {
+    font-size: 15px; font-weight: 400; line-height: 1.9;
+    color: rgba(26,26,26,0.72); max-width: 520px;
+  }
+  .scholarship-photos {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 14px;
+  }
+  .scholarship-photos img {
+    width: 100%; height: 320px; object-fit: cover;
+    border-radius: 10px; border: 1px solid rgba(200,146,10,0.25);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+  }
+  .scholarship-photos img:nth-child(2) { margin-top: 32px; }
   @media (max-width: 768px) {
     .recipient-section { padding: 56px 20px 72px; }
+    .scholarship { padding: 56px 20px 72px; }
+    .scholarship-inner { grid-template-columns: 1fr; gap: 36px; }
+    .scholarship-photos img { height: 240px; }
+    .scholarship-photos img:nth-child(2) { margin-top: 0; }
   }
   @keyframes fadeUp {
     from { opacity: 0; transform: translateY(26px); }
@@ -465,14 +513,7 @@
   </a>
   <ul class="nav-links" id="navLinks">
     <li><a href="/home#mission">Mission</a></li>
-    <li class="nav-item-dropdown">
-      <a href="/gala">Hands of Time Gala</a>
-      <ul class="nav-sub">
-        <li><a href="/gala#honorees">Honorees</a></li>
-        <li><a href="/gala#sponsors">Sponsors</a></li>
-        <li><a href="/gala#tickets">Buy Tickets</a></li>
-      </ul>
-    </li>
+    <li><a href="/gala">Hands of Time Gala</a></li>
     <li><a href="/apply" class="active">Scholarship</a></li>
     <li><a href="/board">Meet the Board</a></li>
     <li><a href="/newsletter">A.M News</a></li>
@@ -760,9 +801,25 @@
 <section class="recipient-section">
   <p class="recipient-status">Applications Closed</p>
   <h1 class="section-title">Scholarship Recipients</h1>
-  <img class="recipient-feature" src="assets/scholarship/scholarship-kennedy.webp" alt="Kennedy receiving the $10,000 Achieve M.O.O.R.E scholarship check" />
+  <img class="recipient-feature" src="assets/scholarship/scholarship-kennedy.webp" alt="Kennedy Watson receiving the $10,000 Achieve M.O.O.R.E. Foundation Scholarship check" />
   <img class="recipient-feature" src="assets/scholarship/scholarship-joshua.webp" alt="Joshua Coleman, Achieve M.O.O.R.E Book Scholarship Award recipient" />
   <img class="recipient-flyer" src="assets/scholarship/scholarship-recipients.jpg" alt="Achieve M.O.O.R.E scholarship recipients" />
+</section>
+
+<section class="scholarship" id="iams">
+  <div class="scholarship-inner">
+    <div class="scholarship-copy">
+      <p class="section-label">Scholarship Spotlight</p>
+      <h2>Investing in Students</h2>
+      <div class="partner-line">Achieve M.O.O.R.E <span class="x">&times;</span> IAMS Foundation</div>
+      <div class="scholarship-amount">$10,000</div>
+      <p>Achieve M.O.O.R.E and the IAMS Foundation partnered to give $10,000 in scholarship support to students across college communities &mdash; expanding access, easing financial barriers, and empowering the next generation of student leaders to Achieve M.O.O.R.E.</p>
+    </div>
+    <div class="scholarship-photos">
+      <img src="assets/photos/scholarship 1.jpg" alt="Achieve M.O.O.R.E x IAMS Foundation scholarship presentation" loading="lazy" />
+      <img src="assets/photos/scholarship 2.jpg" alt="Students receiving the Achieve M.O.O.R.E x IAMS Foundation scholarship" loading="lazy" />
+    </div>
+  </div>
 </section>
 
 <!-- FOOTER -->
